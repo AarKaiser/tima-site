@@ -10,8 +10,8 @@ svg{width:200px;max-width:70%;height:auto;animation:b 2.6s ease-in-out infinite}
 h1{font-size:40px;margin:10px 0 6px}p{margin:6px 0;font-size:18px;line-height:1.4}
 @keyframes b{50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion:reduce){svg{animation:none}}
-.note{margin:22px 0 0;padding:18px 16px;background:rgba(255,105,170,.28);border-radius:18px;border:2px solid #ff6fae;font-family:Georgia,"Times New Roman",serif;font-style:italic;color:#6b1f4d;text-align:center}.note p{margin:0 0 14px;font-size:19px;line-height:1.55}.note p:last-child{margin:0}.note p:first-child,.note p:nth-child(3){font-weight:bold}
-a.ax{display:inline-block;-webkit-tap-highlight-color:transparent;cursor:pointer}
+.note{margin:22px 0 0;padding:18px 16px;background:rgba(255,105,170,.28);border-radius:18px;border:2px solid #ff6fae;font-family:Georgia,"Times New Roman",serif;font-style:italic;color:#6b1f4d;text-align:center}.note p{margin:0;font-size:19px;line-height:1.55}.note p:first-child,.note p:nth-child(3){font-weight:bold;margin-bottom:6px}.note p:nth-child(3){margin-top:19px}
+a.ax{display:inline-block;-webkit-tap-highlight-color:transparent;cursor:pointer;border-radius:20px}a.ax:focus-visible,.zoo:focus-visible{outline:3px solid #6b1f4d;outline-offset:5px}
 .card{position:relative;z-index:1}
 .bns{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .bn{position:absolute;width:54px;height:64px;animation:dr 9s ease-in-out infinite alternate}
@@ -22,6 +22,8 @@ a.ax{display:inline-block;-webkit-tap-highlight-color:transparent;cursor:pointer
 .bn:nth-child(4){left:4%;top:8px;width:40px;height:48px;animation-duration:12s;animation-delay:-2s}.bn:nth-child(4) svg{animation-delay:-.2s}
 .bn:nth-child(5){left:62%;top:6px;width:46px;height:54px;animation-duration:10s;animation-delay:-7s}.bn:nth-child(5) svg{animation-delay:-.5s}
 @keyframes dr{to{transform:translateX(26vw)}}
+@media(min-width:900px){.bn:nth-child(3){left:auto;right:14%;width:54px;height:64px;animation-name:dr-right}.bn:nth-child(5){left:auto;right:5%;width:48px;height:56px;animation-name:dr-right}}
+@keyframes dr-right{to{transform:translateX(-8vw)}}
 @keyframes hp{0%,100%{transform:translateY(0) scaleY(.92)}15%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-26px) scaleY(1.05)}85%{transform:translateY(0) scaleY(.95)}}
 @media (prefers-reduced-motion:reduce){.bn,.bn svg{animation:none}}
 .snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
@@ -29,7 +31,7 @@ a.ax{display:inline-block;-webkit-tap-highlight-color:transparent;cursor:pointer
 @keyframes sn{0%{transform:translate(0,0)}50%{transform:translate(18px,52vh)}100%{transform:translate(-8px,108vh)}}
 @media (prefers-reduced-motion:reduce){.snow{display:none}}
 
-.zoo{margin-top:22px;font:inherit;font-size:20px;font-weight:bold;color:#fff;background:linear-gradient(180deg,#ff6fae,#ff4894);border:2px solid #d63a82;border-radius:999px;padding:13px 24px;cursor:pointer;box-shadow:0 4px 14px rgba(214,58,130,.4);-webkit-tap-highlight-color:transparent}
+.zoo{margin-top:22px;font:inherit;font-size:20px;font-weight:bold;color:#fff;background:linear-gradient(180deg,#d6246e,#b81b5c);border:2px solid #a61a51;border-radius:999px;min-height:52px;padding:10px 18px;cursor:pointer;box-shadow:0 4px 14px rgba(184,27,92,.28);-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:100%}.zoo .paw{width:20px;height:20px;flex:none;animation:none}#zooLabel{white-space:nowrap}@media(max-width:480px){.zoo{width:min(240px,100%);padding-inline:10px;gap:6px}.zoo .paw{width:18px;height:18px}}
 .zoo:active{transform:scale(.96)}
 .roam{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2}
 .ra{position:absolute;left:0;top:0;width:64px;height:64px;will-change:transform}
@@ -66,7 +68,7 @@ a.ax{display:inline-block;-webkit-tap-highlight-color:transparent;cursor:pointer
 </svg></a>
 <h1>Tima Kaiser</h1>
 <div class="note"><p>Tima,</p><p>You’re my princess,<br>My precious,<br>My lucky charm,</p><p>Daddy,</p><p>You know I love you,<br>Please don’t don’t take,<br>My sunshine, away!</p></div>
-<button id="zooBtn" class="zoo" type="button">🐾 Tima's Zoo 🐾</button>
+<button id="zooBtn" class="zoo" type="button"><svg class="paw" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><ellipse cx="5" cy="9" rx="2.2" ry="3" transform="rotate(-24 5 9)"/><ellipse cx="9.5" cy="5.5" rx="2.2" ry="3" transform="rotate(-10 9.5 5.5)"/><ellipse cx="14.5" cy="5.5" rx="2.2" ry="3" transform="rotate(10 14.5 5.5)"/><ellipse cx="19" cy="9" rx="2.2" ry="3" transform="rotate(24 19 9)"/><path d="M12 10c-2.4 0-3.6 2.3-5.1 4-1 1.1-2 2.1-2 3.7 0 2.6 2.7 3.5 4.7 2.6l2.4-1 2.4 1c2 .9 4.7 0 4.7-2.6 0-1.6-1-2.6-2-3.7-1.5-1.7-2.7-4-5.1-4Z"/></svg><span id="zooLabel">Tima's Zoo</span><svg class="paw" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><ellipse cx="5" cy="9" rx="2.2" ry="3" transform="rotate(-24 5 9)"/><ellipse cx="9.5" cy="5.5" rx="2.2" ry="3" transform="rotate(-10 9.5 5.5)"/><ellipse cx="14.5" cy="5.5" rx="2.2" ry="3" transform="rotate(10 14.5 5.5)"/><ellipse cx="19" cy="9" rx="2.2" ry="3" transform="rotate(24 19 9)"/><path d="M12 10c-2.4 0-3.6 2.3-5.1 4-1 1.1-2 2.1-2 3.7 0 2.6 2.7 3.5 4.7 2.6l2.4-1 2.4 1c2 .9 4.7 0 4.7-2.6 0-1.6-1-2.6-2-3.7-1.5-1.7-2.7-4-5.1-4Z"/></svg></button>
 <script>
 (function(){
 // Detailed full-body emoji animals in soft bunny pink.
@@ -75,9 +77,9 @@ var A=[["Cat","\u{1F408}"],["Dog","\u{1F415}"],["Bunny","\u{1F407}"],["Mouse","\
 var order=A.map(function(_,k){return k;});
 for(var s=order.length-1;s>0;s--){var j=Math.floor(Math.random()*(s+1)),t=order[s];order[s]=order[j];order[j]=t;}
 var i=-1;
-var btn=document.getElementById('zooBtn'),roam=document.getElementById('roam');
+var btn=document.getElementById('zooBtn'),label=document.getElementById('zooLabel'),roam=document.getElementById('roam');
 var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var MAXROAM=12;
+var MAXROAM=8;
 var SPEED=45;
 function hearts(x,y){
   if(reduced)return;
@@ -92,27 +94,51 @@ function hearts(x,y){
     (function(el){setTimeout(function(){el.remove()},1100)})(s);
   }
 }
-var RAWM=[],RAFL=false;
-function rawmTick(){if(RAWM.length&&!RAFL){RAFL=true;requestAnimationFrame(rawmStep);}}
+var RAWM=[],RAFL=false,departure=null;
+function setMotion(m){
+  var dir=Math.random()*Math.PI*2,spd=SPEED*(.7+Math.random()*.6);
+  m.vx=Math.cos(dir)*spd;m.vy=Math.sin(dir)*spd;
+  if(m.vx!==0)m.flip.style.transform=m.vx<0?'scaleX(-1)':'scaleX(1)';
+}
+function rawmTick(){if(!reduced&&RAWM.length&&!RAFL){RAFL=true;requestAnimationFrame(rawmStep);}}
 function rawmStep(t){
   RAFL=false;
-  var vw=innerWidth,vh=innerHeight,run=false;
   for(var k=0;k<RAWM.length;k++){
     var m=RAWM[k];
-    if(!m.el.isConnected)continue;
-    run=true;
-    if(m.last==null){m.last=t;continue;}
-    var dt=Math.min((t-m.last)/1000,.5);m.last=t;
+    if(m.last==null){m.last=t;m.turn=t+2600+Math.random()*2200;continue;}
+    if(t>=m.turn){setMotion(m);m.turn=t+2600+Math.random()*2200;}
+    var dt=Math.min((t-m.last)/1000,.1);m.last=t;
+    var xmax=Math.max(0,innerWidth-m.w),ymax=Math.max(0,innerHeight-m.h);
     m.x+=m.vx*dt;m.y+=m.vy*dt;
     if(m.x<0){m.x=0;m.vx=Math.abs(m.vx);}
-    if(m.x>vw-m.w){m.x=vw-m.w;m.vx=-Math.abs(m.vx);}
+    if(m.x>xmax){m.x=xmax;m.vx=-Math.abs(m.vx);}
     if(m.y<0){m.y=0;m.vy=Math.abs(m.vy);}
-    if(m.y>vh-m.h){m.y=vh-m.h;m.vy=-Math.abs(m.vy);}
-    if(m.vx<-.5)m.flip.style.transform='scaleX(-1)';
-    else if(m.vx>.5)m.flip.style.transform='scaleX(1)';
+    if(m.y>ymax){m.y=ymax;m.vy=-Math.abs(m.vy);}
+    if(m.vx!==0)m.flip.style.transform=m.vx<0?'scaleX(-1)':'scaleX(1)';
     m.el.style.transform='translate('+m.x+'px,'+m.y+'px)';
   }
-  if(run)requestAnimationFrame(rawmStep);
+  rawmTick();
+}
+function retireOldest(nextIdx){
+  var old=RAWM.shift();
+  if(reduced||typeof old.el.animate!=='function'){old.el.remove();spawn(nextIdx);return;}
+  var left=old.x+old.w/2<innerWidth/2, x0=old.x,y0=old.y;
+  var end=left?-old.w-12:innerWidth+12, dx=end-x0;
+  old.flip.style.transform=left?'scaleX(-1)':'scaleX(1)';
+  var pos=function(x,y){return 'translate('+x+'px,'+y+'px)';};
+  var anim=old.el.animate([
+    {transform:pos(x0,y0),offset:0},
+    {transform:pos(x0+dx*.28,y0-26),offset:.32},
+    {transform:pos(x0+dx*.62,y0),offset:.66},
+    {transform:pos(end,y0-18),offset:1}
+  ],{duration:620,easing:'ease-out',fill:'forwards'});
+  var pending={finish:function(){
+    if(departure!==pending)return;
+    departure=null;clearTimeout(pending.timer);anim.cancel();old.el.remove();spawn(nextIdx);
+  }};
+  departure=pending;
+  anim.onfinish=pending.finish;
+  pending.timer=setTimeout(pending.finish,700);
 }
 function spawn(idx){
   var rect=btn.getBoundingClientRect();
@@ -143,48 +169,23 @@ function spawn(idx){
     x:Math.min(Math.max(rect.left+rect.width/2-w/2,0),Math.max(vw-w,0)),
     y:Math.min(Math.max(rect.top-h-10,0),Math.max(vh-h,0)),
     vx:0,vy:0,last:null};
-  var ang=Math.random()*Math.PI*2,sp=SPEED*(0.7+Math.random()*0.6);
-  m.vx=Math.cos(ang)*sp;m.vy=Math.sin(ang)*sp;
-  if(reduced){m.vx=0;m.vy=0;}
+  if(!reduced)setMotion(m);
   m.el.style.transform='translate('+m.x+'px,'+m.y+'px)';
-  if(m.vx<-.5)flip.style.transform='scaleX(-1)';
   RAWM.push(m);
-  if(!reduced){
-    setInterval(function(){
-      if(!r.isConnected)return;
-      var a2=Math.random()*Math.PI*2,s2=SPEED*(0.7+Math.random()*0.6);
-      m.vx=Math.cos(a2)*s2;m.vy=Math.sin(a2)*s2;
-    },2600+Math.random()*2200);
-  }else{
-    r.style.transition='transform 1.4s ease';
-    setInterval(function(){
-      if(!r.isConnected)return;
-      m.x=Math.random()*Math.max(0,innerWidth-m.w);
-      m.y=Math.random()*Math.max(0,innerHeight-m.h);
-      m.el.style.transform='translate('+m.x+'px,'+m.y+'px)';
-    },4000);
-  }
   if(!reduced)setTimeout(function(){r.classList.remove('pop')},650);
   setTimeout(function(){tg.remove()},2300);
   rawmTick();
-  var kids=roam.querySelectorAll('.ra');
-  if(kids.length>MAXROAM){
-    var old=kids[0];old.classList.add('go');
-    setTimeout(function(){
-      old.remove();
-      for(var q=RAWM.length-1;q>=0;q--){if(RAWM[q].el===old)RAWM.splice(q,1);}
-    },900);
-  }
   hearts(rect.left+rect.width/2,rect.top);
 }
 function next(){
   i=(i+1)%A.length;
-  btn.textContent='\ud83d\udc3e Release another! \ud83d\udc3e';
-  spawn(order[i]);
+  label.textContent='Release another!';
+  if(departure)departure.finish();
+  if(RAWM.length>=MAXROAM)retireOldest(order[i]);
+  else spawn(order[i]);
 }
 btn.addEventListener('click',next);
 })();
 </script>
 </div></body></html>
-
 
